@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  margin-bottom: 16px;
+}
+
+input#item-input {
+  padding: 6px;
+  width: 70%;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 4px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.important {
+  background-color: yellow;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+li button {
+  margin-left: 8px;
+}
